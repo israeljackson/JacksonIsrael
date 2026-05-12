@@ -1,16 +1,52 @@
-# React + Vite
+# jacksonisrael — Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal portfolio site built to grow with me. Currently focused on showcasing web and dashboard projects for clients. Over time, it will expand to include engineering projects in control systems and embedded software.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What's here right now
 
-## React Compiler
+The site introduces who I am, what I build, and the problems I solve for businesses — specifically Nigerian Instagram-based businesses that are growing faster than their current tools can handle.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Services currently offered:**
+- Custom dashboards (inventory, orders, sales tracking)
+- Simple, functional web pages and landing pages
+- Clean interfaces built for non-technical users
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Built with
+
+- React
+- HTML / CSS / JavaScript
+- Deployed on Vercel
+
+---
+
+## Live site
+
+[jacksonisrael.vercel.app](https://jacksonisrael.vercel.app) <!-- replace with actual URL -->
+
+---
+
+## About me
+
+I'm a Computer Science student at the University of Ibadan, Nigeria, deliberately building toward a career in control systems and embedded engineering. Alongside that technical path, I build real web tools for real businesses — because the problems are genuine and the work sharpens me.
+
+In the coming months, this portfolio will also feature:
+- A Cruise Control System Simulator (Python, PID control)
+- A CAN Bus Telemetry Logger (automotive networking)
+- Hardware-in-the-Loop testing work
+
+For now, if you're a business owner looking for a developer who shows up and delivers — [let's talk](https://instagram.com/jacksonisrael_).
+
+---
+
+## Contact
+
+- Instagram: [@jacksonisrael_](https://instagram.com/jacksonisrael_)
+- GitHub: [github.com/israeljackson](https://github.com/israeljackson)
+
+---
+
+*This site is a living document. It will keep growing.*
