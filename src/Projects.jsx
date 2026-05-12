@@ -72,7 +72,7 @@ function Projects() {
         {projects.map((project) => (
           <div
             key={project.id}
-            className="snap-start shrink-0 w-[85vw] sm:w-[70vw] md:w-[560px]"
+            className="snap-start shrink-0 w-[85vw] sm:w-[70vw] md:w-140"
           >
             <ProjectCard {...project} />
           </div>
