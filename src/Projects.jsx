@@ -52,9 +52,8 @@ function Projects() {
     const track = trackRef.current;
     if (!track) return;
 
-    const cardWidth = track.children[0]?.offsetWidth + 32;
+    const cardWidth = track.children[0]?.offsetWidth + 32; // gap-8 = 32px
     const index = Math.round(track.scrollLeft / cardWidth);
-
     setActiveIndex(index);
   };
 
@@ -68,12 +67,12 @@ function Projects() {
       <div
         ref={trackRef}
         onScroll={handleScroll}
-        className="flex gap-10 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-6 no-scrollbar mt-7"
+        className="flex gap-8 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-6 no-scrollbar mt-7"
       >
         {projects.map((project) => (
           <div
             key={project.id}
-            className="snap-start shrink-0 w-100 md:w-155"
+            className="snap-start shrink-0 w-[85vw] sm:w-[70vw] md:w-[560px]"
           >
             <ProjectCard {...project} />
           </div>

@@ -31,11 +31,12 @@ function Navbar() {
 
 // flex justify-between items-center space-x-3 md:space-x-6 z-50 px-4 sm:px-6 md:px-26 py-4 fixed top-0 left-0 w-full
   return ( 
+    <>
     <nav className={`fixed w-full top-0 z-50 transition-all ${
       scrolled
         ? "bg-white/60 backdrop-blur-md border-b border-white/20 shadow-sm"
         : "bg-white/80 backdrop-blur-md"
-    }`}>
+      }`}>
       {/* Main Bar */}
       <div className="flex justify-between items-center space-x-3 md:space-x-6 z-50 px-4 sm:px-6 md:px-26 py-4 ">
         {/* Logo */}
@@ -73,6 +74,7 @@ function Navbar() {
             <MenuIcon className="w-7 h-7"/>
         </button>
       </div>
+    </nav>
 
       {/* Mobile Navigation Menu */}
       <div 
@@ -84,7 +86,7 @@ function Navbar() {
       />
 
       <div 
-        className={`fixed top-0 right-0 z-40 h-full w-[75vw] max-w-sm bg-stone-900 shadow-xl transition-transform duration-300
+        className={`fixed top-0 right-0 z-50 h-full w-[75vw] max-w-sm bg-stone-900 shadow-xl transition-transform duration-300
           ${isMenuOpen ? "translate-x-0" : "translate-x-full"
         }`}
         role="dialog"
@@ -102,7 +104,7 @@ function Navbar() {
           </button>
         </div>
 
-        <div className="flex flex-col gap-4 px-6-py-6 ml-5">
+        <div className="flex flex-col gap-4 px-6 py-6 ml-5">
           <a 
             href="#home"
             onClick={closeMenu}
@@ -136,7 +138,9 @@ function Navbar() {
           </a>
         </div>
       </div>
-    </nav> 
+    
+    </>
+    
   );
 }
 
